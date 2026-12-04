@@ -1,9 +1,11 @@
 # Cache hierarchy simulator
 
-A trace-driven memory-cache simulator built by a three-person team for TUM's
-Computer Architecture laboratory in summer 2025. The C command-line frontend
-feeds memory requests into a C++/SystemC simulation and reports simulated cycles,
-hits and misses.
+I built this cache simulator with Alwin Wu and Xingye Sheng for TUM's Computer
+Architecture lab in summer 2025. My focus was the C framework, command-line and
+CSV parsing, the test harness, and integration debugging.
+
+The simulator models up to three cache levels in C++/SystemC and reports hits,
+misses and simulated cycles for memory-access traces.
 
 ## Features
 
@@ -59,7 +61,7 @@ R,0x1000,
 
 ## Team and contributions
 
-Attribution follows the [original team report](docs/original-team-report.md).
+See the [English project report](docs/project-report.md) for the design and team contributions.
 
 | Contributor | Coursework contributions |
 |---|---|
@@ -70,25 +72,8 @@ Attribution follows the [original team report](docs/original-team-report.md).
 The original repository also contains course-provided scaffolding. This portfolio
 snapshot does not claim that every line was independently authored by the team.
 
-## Provenance and current limitations
+## Further reading
 
-Prepared from team repository `gra25sproject-t028`, commit
-`57fb601640d2559ed9df2c63aa2b5dadb2c34057`. The original submission is retained
-separately. This copy omits course handouts, slides, administrative files, original
-Git metadata, editor settings and compiled binaries. The separate TLB project is
-not part of this work.
-
-Post-coursework, agent-assisted preparation on December 4, 2026:
-
-- Added this English README and build-artifact exclusions.
-- Corrected the enabled test's impossible five-outcome expectation for four
-  requests to the direct-mapped result of zero hits and four misses.
-- Made the harness return failure when a CSV fixture cannot be read.
-- Added subprocess smoke checks for mapping behavior and existing parser fixtures.
-- Updated the macOS library search path to use the configured SystemC installation.
-
-The original C++ harness enables only one case; additional supplied fixtures are
-not all automated cache-correctness tests. Full multilevel correctness, inclusion,
-LRU eviction, data integrity and timing behavior have not been comprehensively
-verified. No performance speedup is claimed. No new license is granted here;
-public-release permission for the team/course material is still to be confirmed.
+- [Project report (English)](docs/project-report.md)
+- [Original team report (German)](docs/original-team-report.md)
+- [Portfolio preparation and verification notes](docs/portfolio-notes.md)
