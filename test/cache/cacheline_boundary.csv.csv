@@ -1,0 +1,17 @@
+Type,Address,Data
+W,7,0xFF
+W,8,0xAA
+W,15,0xBB
+W,16,0xCC
+W,23,0xDD
+W,24,0xEE
+R,7,
+R,8,
+R,15,
+R,16,
+R,23,
+R,24,
+W,31,0x11
+W,32,0x22
+R,31,
+R,32,

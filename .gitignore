@@ -1,0 +1,6 @@
+*.o
+/project
+/run_tests
+*.vcd
+.DS_Store
+.vscode/
