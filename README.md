@@ -76,4 +76,3 @@ snapshot does not claim that every line was independently authored by the team.
 
 - [Project report (English)](docs/project-report.md)
 - [Original team report (German)](docs/original-team-report.md)
-- [Portfolio preparation and verification notes](docs/portfolio-notes.md)

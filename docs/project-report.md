@@ -4,7 +4,7 @@ English translation of the team's summer 2025 report, prepared with agent
 assistance on December 4, 2026. The [German original](original-team-report.md)
 is preserved unchanged. This translation retains the report's design descriptions
 and background claims; it is not a new verification of hardware characteristics
-or implementation correctness. See [verification notes](portfolio-notes.md).
+or implementation correctness.
 
 ## 1. Introduction and assignment
 
